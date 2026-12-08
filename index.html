@@ -156,6 +156,22 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 
 let songs=[],mode='daily',st=null,audio=new Audio(),raf=0,playing=false,active=-1;
 audio.preload='auto';
+// Blindaje contra controles externos (notificación del sistema, pantalla de bloqueo,
+// teclas multimedia): el audio solo puede sonar si lo arranca play() y nunca más
+// allá del fragmento desbloqueado.
+let allowPlay=false;
+const clipLimit=()=>!st?0:st.done?MAX:CLIPS[level()];
+audio.addEventListener('play',()=>{if(!allowPlay){audio.pause();audio.currentTime=0}});
+audio.addEventListener('pause',()=>{if(playing)stop()});
+// timeupdate sigue disparándose con la pestaña en segundo plano (rAF no).
+audio.addEventListener('timeupdate',()=>{if(!audio.paused&&(!allowPlay||audio.currentTime>clipLimit()+0.05))stop()});
+audio.addEventListener('seeking',()=>{if(!allowPlay&&audio.currentTime>0)audio.currentTime=0});
+if('mediaSession' in navigator){
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:'twenty one pilots Heardle',artist:'¿Qué canción es?'})}catch(e){}
+  const ms={play:()=>{if(!playing)play()},pause:()=>stop(),stop:()=>stop()};
+  ['seekto','seekforward','seekbackward','previoustrack','nexttrack'].forEach(a=>ms[a]=()=>{});
+  Object.entries(ms).forEach(([a,f])=>{try{navigator.mediaSession.setActionHandler(a,f)}catch(e){}});
+}
 
 function jsonp(url){return new Promise((res,rej)=>{const cb='cb'+Math.random().toString(36).slice(2);const s=document.createElement('script');const t=setTimeout(()=>{cleanup();rej(new Error('timeout'))},12000);function cleanup(){clearTimeout(t);window[cb]=()=>{};s.remove()}window[cb]=d=>{cleanup();res(d)};s.onerror=()=>{cleanup();rej(new Error('net'))};s.src=url+'&callback='+cb;document.head.appendChild(s)})}
 
@@ -257,12 +273,14 @@ let cdTimer=0;
 function countdown(){clearInterval(cdTimer);const el=$('cd');if(!el)return;const tick=()=>{const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);const s=Math.max(0,Math.floor((m-n)/1000));el.textContent='Siguiente canción en '+String(Math.floor(s/3600)).padStart(2,'0')+':'+String(Math.floor(s/60)%60).padStart(2,'0')+':'+String(s%60).padStart(2,'0');if(s===0&&mode==='daily')start('daily')};tick();cdTimer=setInterval(tick,1000)}
 
 function setIcon(p){$('icon').setAttribute('d',p?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4l13 8-13 8z')}
-function stop(){playing=false;cancelAnimationFrame(raf);audio.pause();setIcon(false);$('prog').style.width='0';$('tNow').textContent=fmt(0)}
+function stop(){playing=false;allowPlay=false;cancelAnimationFrame(raf);audio.pause();try{audio.currentTime=0}catch(e){}setIcon(false);$('prog').style.width='0';$('tNow').textContent=fmt(0)}
 async function play(){
   if(playing){stop();return}
-  const lim=st.done?MAX:CLIPS[level()];
+  const lim=clipLimit();
   audio.currentTime=0;
-  try{await audio.play()}catch(e){return}
+  allowPlay=true;
+  try{await audio.play()}catch(e){allowPlay=false;return}
+  if(!allowPlay)return;
   playing=true;setIcon(true);
   const loop=()=>{const t=audio.currentTime;$('prog').style.width=Math.min(t,lim)/MAX*100+'%';$('tNow').textContent=fmt(Math.min(t,lim));if(t>=lim||audio.ended){stop();return}raf=requestAnimationFrame(loop)};
   raf=requestAnimationFrame(loop);
