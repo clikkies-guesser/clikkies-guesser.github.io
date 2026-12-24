@@ -87,6 +87,8 @@ dialog::backdrop{background:#000a}
 .dist i{display:block;background:var(--yellow);color:#111;font-style:normal;text-align:right;padding:0 6px;border-radius:3px;min-width:22px}
 footer{text-align:center;color:var(--dim);font-size:13px;padding:20px}
 footer a{color:var(--dim)}
+html[lang=en] [data-l=es],html[lang=es] [data-l=en]{display:none!important}
+.hbtn.lang{padding:0 10px;font-size:13px;letter-spacing:.5px}
 .linkish{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .linkish:hover{color:var(--yellow)}
 .linkish:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
@@ -98,49 +100,65 @@ footer a{color:var(--dim)}
 <body>
 <header>
   <h1>twenty one pilots <span>heardle</span></h1>
-  <div style="display:flex;gap:8px"><button class="hbtn" id="helpBtn">Cómo jugar</button><button class="hbtn" id="statsBtn">Stats</button></div>
+  <div style="display:flex;gap:8px"><button class="hbtn" id="helpBtn" data-i18n="howto">Cómo jugar</button><button class="hbtn" id="statsBtn" data-i18n="stats">Stats</button><button class="hbtn lang" id="langBtn" aria-label="Change language / Cambiar idioma">EN</button></div>
 </header>
 <main>
-  <div class="tabs"><button class="tab on" data-mode="daily">Diario</button><button class="tab" data-mode="practice">Práctica</button></div>
+  <div class="tabs"><button class="tab on" data-mode="daily" data-i18n="daily">Diario</button><button class="tab" data-mode="practice" data-i18n="practice">Práctica</button></div>
   <div class="status"><span id="stLeft"></span><span id="stRight"></span></div>
-  <div id="loading" class="msg">Cargando canciones…</div>
+  <div id="loading" class="msg" data-i18n="loading">Cargando canciones…</div>
   <div id="game" hidden>
     <ul class="slots" id="slots"></ul>
     <div class="player">
       <div class="bar" id="bar"><div class="unl" id="unl"></div><div class="prog" id="prog"></div></div>
-      <div class="prow"><span id="tNow">0:00.0</span><button class="play" id="play" aria-label="Reproducir" disabled><svg viewBox="0 0 24 24" fill="currentColor"><path id="icon" d="M7 4l13 8-13 8z"/></svg></button><span id="tMax">0:00.1</span></div>
+      <div class="prow"><span id="tNow">0:00.0</span><button class="play" id="play" data-i18n-aria="playBtn" aria-label="Reproducir" disabled><svg viewBox="0 0 24 24" fill="currentColor"><path id="icon" d="M7 4l13 8-13 8z"/></svg></button><span id="tMax">0:00.1</span></div>
     </div>
     <div class="guess" id="guessBox">
       <div class="sug" id="sug"></div>
-      <input id="inp" placeholder="Adivina la canción de twenty one pilots" autocomplete="off" aria-label="Tu respuesta">
+      <input id="inp" placeholder="Adivina la canción de twenty one pilots" data-i18n-ph="placeholder" autocomplete="off" aria-label="Tu respuesta" data-i18n-aria="answer">
       <button class="btn g" id="skip">SALTAR (+1s)</button>
-      <button class="btn y" id="go">ADIVINAR</button>
+      <button class="btn y" id="go" data-i18n="guess">ADIVINAR</button>
     </div>
     <div class="result" id="result"></div>
   </div>
 </main>
-<footer>Audio: previews de 30 s de Apple Music / iTunes. Proyecto de fans sin relación con la banda.<br><button type="button" class="linkish" data-open="privacy">Privacidad y aviso legal</button></footer>
+<footer><span data-i18n="footer">Audio: previews de 30 s de Apple Music / iTunes. Proyecto de fans sin relación con la banda.</span><br><button type="button" class="linkish" data-open="privacy" data-i18n="privLink">Privacidad y aviso legal</button></footer>
 
-<dialog id="help"><h2 style="font:700 24px Oswald;margin-top:0">Cómo jugar</h2>
+<dialog id="help"><div data-l="es"><h2 style="font:700 24px Oswald;margin-top:0">Cómo jugar</h2>
 <p>Escucha el fragmento y adivina la canción de twenty one pilots en 6 intentos.</p>
 <p>Cada fallo o salto desbloquea un fragmento más largo: 0,1 s, 1 s, 2 s, 4 s, 10 s y 15 s.</p>
 <p>🟩 acierto · 🟨 canción del mismo álbum · 🟥 fallo · ⬛ saltado</p>
 <p>Hay una canción diaria nueva a medianoche (hora local) y un modo práctica ilimitado.</p>
 <p class="small">Sin cookies ni estadísticas de visitas: tu progreso solo se guarda en tu navegador. <button type="button" class="linkish" data-open="privacy">Privacidad y aviso legal</button></p>
-<button class="btn y" onclick="this.closest('dialog').close()">VALE</button></dialog>
+</div><div data-l="en"><h2 style="font:700 24px Oswald;margin-top:0">How to play</h2>
+<p>Listen to the clip and guess the twenty one pilots song in 6 tries.</p>
+<p>Each wrong guess or skip unlocks a longer clip: 0.1 s, 1 s, 2 s, 4 s, 10 s and 15 s.</p>
+<p>🟩 correct · 🟨 song from the same album · 🟥 wrong · ⬛ skipped</p>
+<p>There's a new daily song at midnight (local time) and an unlimited practice mode.</p>
+<p class="small">No cookies and no visitor tracking: your progress is only saved in your browser. <button type="button" class="linkish" data-open="privacy">Privacy &amp; legal notice</button></p>
+</div><button class="btn y" onclick="this.closest('dialog').close()" data-i18n="ok">VALE</button></dialog>
 <!-- Información del art. 13 RGPD y art. 10 LSSI. Este juego no usa analítica: no se cuentan visitas. -->
-<dialog id="privacy" aria-labelledby="privTitle"><h2 id="privTitle" tabindex="-1" autofocus style="font:700 24px Oswald;margin-top:0;outline:none">Privacidad y aviso legal</h2>
+<dialog id="privacy" aria-labelledby="privTitle"><h2 id="privTitle" tabindex="-1" autofocus style="font:700 24px Oswald;margin-top:0;outline:none" data-i18n="privLink">Privacidad y aviso legal</h2><div data-l="es">
 <p><b>Responsable:</b> Fabricio Troya · <a href="mailto:fabriciotroya@gmail.com">fabriciotroya@gmail.com</a>. twenty one pilots heardle es un juego gratuito, sin publicidad y sin ánimo de lucro. No pedimos registro ni ningún dato personal.</p>
-<p><b>En tu dispositivo:</b> guardamos en el almacenamiento local del navegador tu partida del día, tus estadísticas, si ya has visto «Cómo jugar» y una copia de la lista de canciones (se renueva cada 24 h) para no tener que descargarla en cada visita. No usamos cookies. Es necesario para jugar y no se envía a ningún sitio; puedes borrarlo borrando los datos de este sitio en tu navegador.</p>
+<p><b>En tu dispositivo:</b> guardamos en el almacenamiento local del navegador tu partida del día, tus estadísticas, si ya has visto «Cómo jugar» y el idioma que elijas y, si hace falta, una copia de la lista de canciones (se renueva cada 24 h). No usamos cookies. Es necesario para jugar y no se envía a ningún sitio; puedes borrarlo borrando los datos de este sitio en tu navegador.</p>
 <p><b>Sin estadísticas:</b> no contamos visitas ni usamos herramientas de analítica, publicidad o redes sociales.</p>
-<p><b>Canciones y audio:</b> la lista de canciones, los fragmentos de audio y las carátulas se cargan directamente desde los servidores de Apple (iTunes / Apple Music), así que Apple recibe tu dirección IP y los datos técnicos de cualquier conexión (navegador, idioma). Sin esa conexión el juego no puede funcionar (interés legítimo, art. 6.1.f RGPD). Apple trata esos datos según su <a href="https://www.apple.com/es/legal/privacy/es/" target="_blank" rel="noopener">política de privacidad</a>. El botón «Escuchar entera» te lleva a Apple Music.</p>
+<p><b>Canciones y audio:</b> la lista de canciones se carga desde este mismo sitio (y, solo si no está disponible, desde Apple). Los fragmentos de audio y las carátulas se cargan directamente desde los servidores de Apple (iTunes / Apple Music), así que Apple recibe tu dirección IP y los datos técnicos de cualquier conexión (navegador, idioma). Sin esa conexión el juego no puede funcionar (interés legítimo, art. 6.1.f RGPD). Apple trata esos datos según su <a href="https://www.apple.com/es/legal/privacy/es/" target="_blank" rel="noopener">política de privacidad</a>. El botón «Escuchar entera» te lleva a Apple Music.</p>
 <p><b>Alojamiento:</b> la página se sirve desde GitHub Pages (GitHub, Inc., EE. UU.), que registra la dirección IP de cada visita por seguridad (art. 6.1.f RGPD). La transferencia a EE. UU. está amparada por el Marco de Privacidad de Datos UE-EE. UU., al que GitHub está adherido. Más información en la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">declaración de privacidad de GitHub</a>.</p>
 <p><b>Nada más:</b> las fuentes van dentro de la página, así que no se conecta a otros servicios. Al compartir, el resultado solo se copia a tu portapapeles.</p>
 <p><b>Tus derechos:</b> puedes pedir el acceso, la rectificación, la supresión, la limitación, la portabilidad o la oposición escribiendo a <a href="mailto:fabriciotroya@gmail.com">fabriciotroya@gmail.com</a>. Como no guardamos datos que te identifiquen, normalmente no podremos relacionar ningún dato contigo. Si crees que no se respetan tus derechos, puedes reclamar ante la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
 <p><b>Licencias:</b> fuentes Oswald e Inter (SIL Open Font License). Las canciones, las carátulas y el nombre twenty one pilots pertenecen a sus titulares; este es un proyecto de fans sin relación con la banda ni con Apple.</p>
-<button class="btn y" onclick="this.closest('dialog').close()">CERRAR</button></dialog>
-<dialog id="statsD"><h2 style="font:700 24px Oswald;margin-top:0">Estadísticas (diario)</h2><div id="statsBody"></div>
-<button class="btn y" onclick="this.closest('dialog').close()">CERRAR</button></dialog>
+</div><div data-l="en">
+<p><b>Controller:</b> Fabricio Troya · <a href="mailto:fabriciotroya@gmail.com">fabriciotroya@gmail.com</a>. twenty one pilots heardle is a free, ad-free, non-profit game. We don't ask you to sign up or for any personal data.</p>
+<p><b>On your device:</b> we save in your browser's local storage your game of the day, your statistics, whether you've seen "How to play", the language you chose and, if needed, a copy of the song list (refreshed every 24 h). We don't use cookies. This is needed to play and is never sent anywhere; you can delete it by clearing this site's data in your browser.</p>
+<p><b>No tracking:</b> we don't count visits or use analytics, advertising or social media tools.</p>
+<p><b>Songs and audio:</b> the song list is loaded from this same site (and, only if it isn't available, from Apple). Audio clips and cover art are loaded directly from Apple's servers (iTunes / Apple Music), so Apple receives your IP address and the technical data of any connection (browser, language). The game can't work without that connection (legitimate interest, Art. 6(1)(f) GDPR). Apple processes this data under its <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">privacy policy</a>. The "Full song" button takes you to Apple Music.</p>
+<p><b>Hosting:</b> the page is served by GitHub Pages (GitHub, Inc., USA), which logs the IP address of each visit for security (Art. 6(1)(f) GDPR). The transfer to the USA is covered by the EU-US Data Privacy Framework, which GitHub has joined. More information in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
+<p><b>Nothing else:</b> the fonts are embedded in the page, so it doesn't connect to any other service. When you share, your result is only copied to your clipboard.</p>
+<p><b>Your rights:</b> you can request access, rectification, erasure, restriction, portability or object by writing to <a href="mailto:fabriciotroya@gmail.com">fabriciotroya@gmail.com</a>. Since we don't store data that identifies you, we usually won't be able to link any data to you. If you think your rights aren't being respected, you can complain to the <a href="https://www.aepd.es/en" target="_blank" rel="noopener">Spanish Data Protection Agency (AEPD)</a>.</p>
+<p><b>Licences:</b> Oswald and Inter fonts (SIL Open Font License). The songs, cover art and the twenty one pilots name belong to their owners; this is a fan project not affiliated with the band or with Apple.</p>
+</div>
+<button class="btn y" onclick="this.closest('dialog').close()" data-i18n="close">CERRAR</button></dialog>
+<dialog id="statsD"><h2 style="font:700 24px Oswald;margin-top:0" data-i18n="statsTitle">Estadísticas (diario)</h2><div id="statsBody"></div>
+<button class="btn y" onclick="this.closest('dialog').close()" data-i18n="close">CERRAR</button></dialog>
 
 <script>
 {
@@ -153,6 +171,22 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\(.*?\)|\[.*?\]/g,'').replace(/[^a-z0-9]/g,'');
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+const TXT={
+es:{howto:'Cómo jugar',stats:'Stats',daily:'Diario',practice:'Práctica',loading:'Cargando canciones…',playBtn:'Reproducir',placeholder:'Adivina la canción de twenty one pilots',answer:'Tu respuesta',guess:'ADIVINAR',skip:'SALTAR (+{n}s)',giveup:'RENDIRSE',footer:'Audio: previews de 30 s de Apple Music / iTunes. Proyecto de fans sin relación con la banda.',privLink:'Privacidad y aviso legal',statsTitle:'Estadísticas (diario)',close:'CERRAR',ok:'VALE',dailyN:'Diario #{n}',practiceMode:'Modo práctica',ofSix:'{n} de 6',skipped:'Saltado',first:'¡A la primera! Eres un auténtico Skeleton Clique.',wonIn:'¡Acertaste en {n} intentos!',lost:'Esta vez no ha habido suerte.',copy:'COPIAR RESULTADO',another:'OTRA CANCIÓN',listen:'ESCUCHAR ENTERA',sharePractice:'(práctica)',copied:'¡COPIADO!',copyFail:'NO SE PUDO COPIAR',next:'Siguiente canción en {t}',played:'Jugadas',winPct:'Aciertos',streak:'Racha',best:'Mejor racha',whichSong:'¿Qué canción es?',error:'No se pudieron cargar las canciones. Comprueba tu conexión y, si usas un bloqueador de anuncios o contenido, desactívalo para esta página.',retry:'REINTENTAR',other:'EN'},
+en:{howto:'How to play',stats:'Stats',daily:'Daily',practice:'Practice',loading:'Loading songs…',playBtn:'Play',placeholder:'Guess the twenty one pilots song',answer:'Your answer',guess:'GUESS',skip:'SKIP (+{n}s)',giveup:'GIVE UP',footer:'Audio: 30-second previews from Apple Music / iTunes. Fan project, not affiliated with the band.',privLink:'Privacy & legal notice',statsTitle:'Statistics (daily)',close:'CLOSE',ok:'GOT IT',dailyN:'Daily #{n}',practiceMode:'Practice mode',ofSix:'{n} of 6',skipped:'Skipped',first:"First try! You're a true member of the Skeleton Clique.",wonIn:'You got it in {n} tries!',lost:'No luck this time.',copy:'COPY RESULT',another:'ANOTHER SONG',listen:'FULL SONG',sharePractice:'(practice)',copied:'COPIED!',copyFail:"COULDN'T COPY",next:'Next song in {t}',played:'Played',winPct:'Win %',streak:'Streak',best:'Best streak',whichSong:'Which song is it?',error:"Couldn't load the songs. Check your connection and, if you use an ad or content blocker, turn it off for this page.",retry:'TRY AGAIN',other:'ES'}};
+let lang=store.get('top_lang',null);
+if(lang!=='es'&&lang!=='en')lang=/^es\b/i.test(navigator.language||'')?'es':'en';
+const t=(k,v={})=>TXT[lang][k].replace(/\{(\w+)\}/g,(_,x)=>v[x]);
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t(e.dataset.i18n));
+  document.querySelectorAll('[data-i18n-ph]').forEach(e=>e.placeholder=t(e.dataset.i18nPh));
+  document.querySelectorAll('[data-i18n-aria]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.i18nAria)));
+  $('langBtn').textContent=t('other');
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:'twenty one pilots Heardle',artist:t('whichSong')})}catch(e){}
+}
+applyLang();
 
 let songs=[],mode='daily',st=null,audio=new Audio(),raf=0,playing=false,active=-1;
 audio.preload='auto';
@@ -167,15 +201,17 @@ audio.addEventListener('pause',()=>{if(playing)stop()});
 audio.addEventListener('timeupdate',()=>{if(!audio.paused&&(!allowPlay||audio.currentTime>clipLimit()+0.05))stop()});
 audio.addEventListener('seeking',()=>{if(!allowPlay&&audio.currentTime>0)audio.currentTime=0});
 if('mediaSession' in navigator){
-  try{navigator.mediaSession.metadata=new MediaMetadata({title:'twenty one pilots Heardle',artist:'¿Qué canción es?'})}catch(e){}
   const ms={play:()=>{if(!playing)play()},pause:()=>stop(),stop:()=>stop()};
   ['seekto','seekforward','seekbackward','previoustrack','nexttrack'].forEach(a=>ms[a]=()=>{});
   Object.entries(ms).forEach(([a,f])=>{try{navigator.mediaSession.setActionHandler(a,f)}catch(e){}});
 }
 
-function jsonp(url){return new Promise((res,rej)=>{const cb='cb'+Math.random().toString(36).slice(2);const s=document.createElement('script');const t=setTimeout(()=>{cleanup();rej(new Error('timeout'))},12000);function cleanup(){clearTimeout(t);window[cb]=()=>{};s.remove()}window[cb]=d=>{cleanup();res(d)};s.onerror=()=>{cleanup();rej(new Error('net'))};s.src=url+'&callback='+cb;document.head.appendChild(s)})}
+function jsonp(url){return new Promise((res,rej)=>{const cb='cb'+Math.random().toString(36).slice(2);const s=document.createElement('script');const t=setTimeout(()=>{cleanup();rej(new Error('timeout'))},20000);function cleanup(){clearTimeout(t);window[cb]=()=>{};s.remove()}window[cb]=d=>{cleanup();res(d)};s.onerror=()=>{cleanup();rej(new Error('net'))};s.src=url+'&callback='+cb;document.head.appendChild(s)})}
 
 async function loadSongs(){
+  // 1) catálogo estático del propio sitio (songs.json, generado por GitHub Actions)
+  try{const r=await fetch('songs.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(Array.isArray(j.songs)&&j.songs.length>20)return j.songs}}catch(e){}
+  // 2) respaldo: caché local o búsqueda directa en iTunes
   const cached=store.get('top_songs',null);
   if(cached&&Date.now()-cached.t<864e5&&cached.list.length>20)return cached.list;
   const results=await Promise.allSettled(QUERIES.map(q=>jsonp('https://itunes.apple.com/search?media=music&entity=song&limit=200&country=se&term='+encodeURIComponent(q))));
@@ -228,13 +264,13 @@ const level=()=>Math.min(st.guesses.length,CLIPS.length-1);
 const fmt=t=>Math.floor(t/60)+':'+(t%60).toFixed(1).padStart(4,'0');
 
 function render(){
-  $('stLeft').textContent=mode==='daily'?'Diario #'+dayNumber():'Modo práctica';
-  $('stRight').textContent=st.done?'':(st.guesses.length+1)+' de 6';
+  $('stLeft').textContent=mode==='daily'?t('dailyN',{n:dayNumber()}):t('practiceMode');
+  $('stRight').textContent=st.done?'':t('ofSix',{n:st.guesses.length+1});
   const ans=songByName(st.song);
   $('slots').innerHTML=Array.from({length:6},(_,i)=>{
     const g=st.guesses[i];
     if(!g)return `<li class="${i===st.guesses.length&&!st.done?'cur':''}"><b>${i+1}</b></li>`;
-    if(g.skip)return `<li class="skip"><b>${i+1}</b>Saltado</li>`;
+    if(g.skip)return `<li class="skip"><b>${i+1}</b>${t('skipped')}</li>`;
     const ok=g.name===ans.name,near=!ok&&songByName(g.name)?.album===ans.album;
     return `<li class="${ok?'ok':near?'near':'wrong'}"><b>${i+1}</b>${ok?'✓':'✗'} ${esc(g.name)}</li>`;
   }).join('');
@@ -244,18 +280,18 @@ function render(){
   CLIPS.slice(0,-1).forEach(c=>{const t=document.createElement('div');t.className='tick';t.style.left=(c/MAX*100)+'%';$('bar').appendChild(t)});
   $('tMax').textContent=fmt(lim);
   $('guessBox').style.display=st.done?'none':'flex';
-  $('skip').textContent=st.guesses.length>=5?'RENDIRSE':'SALTAR (+'+(CLIPS[level()+1]-CLIPS[level()]).toFixed(CLIPS[level()]<1?1:0).replace('.',',')+'s)';
+  if(st.guesses.length>=5)$('skip').textContent=t('giveup');else{const d=(CLIPS[level()+1]-CLIPS[level()]).toFixed(CLIPS[level()]<1?1:0);$('skip').textContent=t('skip',{n:lang==='es'?d.replace('.',','):d})}
   const r=$('result');
   if(st.done){
     r.style.display='block';
     const n=st.guesses.length;
     r.innerHTML=`<img src="${esc(ans.art)}" alt=""><h2>${esc(ans.name)}</h2><p>${esc(ans.album)} · ${esc((ans.date||'').slice(0,4))}</p>
-    <p style="color:var(--ink);font-weight:600">${st.won?(n===1?'¡A la primera! Eres un auténtico Skeleton Clique.':'¡Acertaste en '+n+' intentos!'):'Esta vez no ha habido suerte.'}</p>
+    <p style="color:var(--ink);font-weight:600">${st.won?(n===1?t('first'):t('wonIn',{n})):t('lost')}</p>
     <div class="emo">${emojis()}</div>
     <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px">
-      <button class="btn y" id="share">COPIAR RESULTADO</button>
-      ${mode==='practice'?'<button class="btn g" id="again">OTRA CANCIÓN</button>':''}
-      <a class="btn g" style="display:inline-grid;place-items:center;text-decoration:none" href="${esc(ans.link)}" target="_blank" rel="noopener">ESCUCHAR ENTERA</a>
+      <button class="btn y" id="share">${t('copy')}</button>
+      ${mode==='practice'?'<button class="btn g" id="again">'+t('another')+'</button>':''}
+      <a class="btn g" style="display:inline-grid;place-items:center;text-decoration:none" href="${esc(ans.link)}" target="_blank" rel="noopener">${t('listen')}</a>
     </div>${mode==='daily'?'<p id="cd" style="margin-top:12px"></p>':''}`;
     $('share').onclick=share;
     if($('again'))$('again').onclick=()=>start('practice');
@@ -265,12 +301,12 @@ function render(){
 
 function emojis(){const ans=songByName(st.song);return Array.from({length:6},(_,i)=>{const g=st.guesses[i];if(!g)return '⬜';if(g.skip)return '⬛';if(g.name===ans.name)return '🟩';return songByName(g.name)?.album===ans.album?'🟨':'🟥'}).join('')}
 async function share(){
-  const txt=`twenty one pilots Heardle ${mode==='daily'?'#'+dayNumber():'(práctica)'}\n🔊${emojis()}\n${st.won?st.guesses.length+'/6':'X/6'}\n\n${SITE}`;
-  try{await navigator.clipboard.writeText(txt);$('share').textContent='¡COPIADO!'}catch(e){$('share').textContent='NO SE PUDO COPIAR'}
+  const txt=`twenty one pilots Heardle ${mode==='daily'?'#'+dayNumber():t('sharePractice')}\n🔊${emojis()}\n${st.won?st.guesses.length+'/6':'X/6'}\n\n${SITE}`;
+  try{await navigator.clipboard.writeText(txt);$('share').textContent=t('copied')}catch(e){$('share').textContent=t('copyFail')}
 }
 
 let cdTimer=0;
-function countdown(){clearInterval(cdTimer);const el=$('cd');if(!el)return;const tick=()=>{const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);const s=Math.max(0,Math.floor((m-n)/1000));el.textContent='Siguiente canción en '+String(Math.floor(s/3600)).padStart(2,'0')+':'+String(Math.floor(s/60)%60).padStart(2,'0')+':'+String(s%60).padStart(2,'0');if(s===0&&mode==='daily')start('daily')};tick();cdTimer=setInterval(tick,1000)}
+function countdown(){clearInterval(cdTimer);const el=$('cd');if(!el)return;const tick=()=>{const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);const s=Math.max(0,Math.floor((m-n)/1000));el.textContent=t('next',{t:String(Math.floor(s/3600)).padStart(2,'0')+':'+String(Math.floor(s/60)%60).padStart(2,'0')+':'+String(s%60).padStart(2,'0')});if(s===0&&mode==='daily')start('daily')};tick();cdTimer=setInterval(tick,1000)}
 
 function setIcon(p){$('icon').setAttribute('d',p?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4l13 8-13 8z')}
 function stop(){playing=false;allowPlay=false;cancelAnimationFrame(raf);audio.pause();try{audio.currentTime=0}catch(e){}setIcon(false);$('prog').style.width='0';$('tNow').textContent=fmt(0)}
@@ -327,8 +363,12 @@ $('helpBtn').onclick=()=>$('help').showModal();
 // Privacidad: se abre desde el pie de página o desde «Cómo jugar» (cierra el diálogo abierto antes).
 document.addEventListener('click',e=>{if(!e.target.closest('[data-open=privacy]'))return;document.querySelectorAll('dialog[open]').forEach(d=>d.close());$('privacy').showModal();$('privacy').scrollTop=0});
 $('statsBtn').onclick=()=>{const s=store.get('top_stats',{played:0,wins:0,streak:0,best:0,dist:[0,0,0,0,0,0,0]});const mx=Math.max(1,...s.dist);
-  $('statsBody').innerHTML=`<div class="stats"><div><b>${s.played}</b><span>Jugadas</span></div><div><b>${s.played?Math.round(s.wins/s.played*100):0}%</b><span>Aciertos</span></div><div><b>${s.streak}</b><span>Racha</span></div><div><b>${s.best}</b><span>Mejor racha</span></div></div>
-  <div class="dist">${s.dist.map((n,i)=>`<div><span style="width:14px">${i<6?i+1:'X'}</span><i style="width:${Math.max(8,n/mx*100)}%">${n}</i></div>`).join('')}</div>`;$('statsD').showModal()};
+  $('statsBody').innerHTML=`<div class="stats"><div><b>${s.played}</b><span>${t('played')}</span></div><div><b>${s.played?Math.round(s.wins/s.played*100):0}%</b><span>${t('winPct')}</span></div><div><b>${s.streak}</b><span>${t('streak')}</span></div><div><b>${s.best}</b><span>${t('best')}</span></div></div>
+  <div class="dist">${s.dist.map((n,i)=>`<div><span style="width:14px">${i<6?i+1:'X'}</span><i style="width:${Math.max(8,n/mx*100)}%">${n}</i></div>`).join('')}</div>`;if(!$('statsD').open)$('statsD').showModal()};
+
+let loadFailed=false;
+function showError(){$('loading').innerHTML=esc(t('error'))+'<br><button type="button" class="btn y" style="margin-top:14px" onclick="location.reload()">'+esc(t('retry'))+'</button>'}
+$('langBtn').onclick=()=>{lang=lang==='es'?'en':'es';store.set('top_lang',lang);applyLang();if(loadFailed)showError();if(st&&songs.length)render();$('statsD').open&&$('statsBtn').onclick()};
 
 loadSongs().then(list=>{
   songs=list;
@@ -336,7 +376,7 @@ loadSongs().then(list=>{
   $('loading').hidden=true;$('game').hidden=false;
   start('daily');
   if(!store.get('top_seen',false)){store.set('top_seen',true);$('help').showModal()}
-}).catch(()=>{songs=[];$('game').hidden=true;$('loading').hidden=false;$('loading').className='msg err';$('loading').textContent='No se pudieron cargar las canciones desde iTunes. Si lo estás viendo en la vista previa de Claude, ábrelo en un navegador normal o súbelo a GitHub Pages: la vista previa bloquea las conexiones externas.'});
+}).catch(()=>{songs=[];$('game').hidden=true;$('loading').hidden=false;$('loading').className='msg err';loadFailed=true;showError()});
 }
 </script>
 </body>
