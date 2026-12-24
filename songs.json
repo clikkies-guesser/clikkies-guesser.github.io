@@ -1,0 +1,860 @@
+{
+ "updated": "2026-12-24",
+ "songs": [
+  {
+   "id": 1784341982,
+   "name": "A Car, a Torch, a Death",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/82/58/d6825858-2bb9-084e-a009-158ea94edc9f/mzaf_5782818193068922780.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/a-car-a-torch-a-death/1784341970?i=1784341982&uo=4"
+  },
+  {
+   "id": 1784341974,
+   "name": "Addict With A Pen",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/53/4e/3c534e23-9cbb-00fe-8a7e-4555e545e661/mzaf_13693493827435723568.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/addict-with-a-pen/1784341970?i=1784341974&uo=4"
+  },
+  {
+   "id": 1784341980,
+   "name": "Air Catcher",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/4c/36/6e4c3626-56dd-cd71-d92f-2dc98735cc76/mzaf_15782734175993974348.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/air-catcher/1784341970?i=1784341980&uo=4"
+  },
+  {
+   "id": 1733371066,
+   "name": "At The Risk Of Feeling Dumb",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/fd/04/92fd0425-a618-93ef-12d9-2d75810e5577/mzaf_5503529331245982151.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/at-the-risk-of-feeling-dumb/1733370881?i=1733371066&uo=4"
+  },
+  {
+   "id": 1733371037,
+   "name": "Backslide",
+   "album": "Clancy",
+   "date": "2024-04-25T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/d8/8e/1dd88e81-3fbc-bbdb-6c8c-9ab589442054/mzaf_2487462811090247957.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/backslide/1733370881?i=1733371037&uo=4"
+  },
+  {
+   "id": 1422828465,
+   "name": "Bandito",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/e3/eb/42e3eb7b-7a77-b7c0-4bbb-c582a1432837/mzaf_3511056542478652658.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/bandito/1422828208?i=1422828465&uo=4"
+  },
+  {
+   "id": 1784341984,
+   "name": "Before You Start Your Day",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/b5/e8/52b5e80b-5aee-978b-2acc-600400db3c4a/mzaf_10470169227907172245.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/before-you-start-your-day/1784341970?i=1784341984&uo=4"
+  },
+  {
+   "id": 1561837018,
+   "name": "Bounce Man",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/50/d0/2150d070-7530-133d-3ba4-ab4c85495cae/mzaf_876263870311003581.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/bounce-man/1561836997?i=1561837018&uo=4"
+  },
+  {
+   "id": 1152679212,
+   "name": "Cancer",
+   "album": "Cancer",
+   "date": "2016-09-14T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/da/2a/d2/da2ad25e-d05d-7922-48f7-415fb4eb1d84/075679905093.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/f7/45/92f7457e-7252-7378-bc7f-6a42f070d86b/mzaf_12096908925865310760.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/cancer/1152679154?i=1152679212&uo=4"
+  },
+  {
+   "id": 585128671,
+   "name": "Car Radio",
+   "album": "Vessel",
+   "date": "2011-07-08T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/3a/38/153a384e-f784-82c3-59ce-028f2f65ecaa/mzaf_2613530958360325626.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/car-radio/585128397?i=585128671&uo=4"
+  },
+  {
+   "id": 1827507411,
+   "name": "Center Mass",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/4f/74/e84f740b-5869-1fcd-b1b9-a4420ec69cc6/mzaf_4271551968992578457.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/center-mass/1827507396?i=1827507411&uo=4"
+  },
+  {
+   "id": 1422828214,
+   "name": "Chlorine",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/40/8b/e1408bb3-4c7f-1548-7c9d-b905f98801f2/mzaf_15459784161882310369.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/chlorine/1422828208?i=1422828214&uo=4"
+  },
+  {
+   "id": 1561837006,
+   "name": "Choker",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/7e/2d/407e2d2f-3c05-6f34-e2a3-6dcca6066c11/mzaf_13441199393531973413.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/choker/1561836997?i=1561837006&uo=4"
+  },
+  {
+   "id": 1543103936,
+   "name": "Christmas Saves The Year",
+   "album": "Christmas Saves The Year",
+   "date": "2020-12-08T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/64/d0/5264d066-236f-1079-3135-e6a610411c2a/075679794536.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/23/23/41232334-9906-afc5-1936-b07fe166ad3a/mzaf_17650370023127561122.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/christmas-saves-the-year/1543103935?i=1543103936&uo=4"
+  },
+  {
+   "id": 1827507397,
+   "name": "City Walls",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/a5/50/cda55065-df08-bab7-cf6d-60832b63d7b7/mzaf_14271043443031038993.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/city-walls/1827507396?i=1827507397&uo=4"
+  },
+  {
+   "id": 1827507412,
+   "name": "Cottonwood",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/1c/b8/241cb87a-0f88-f801-4c5e-849b413dea2d/mzaf_7870350834730448574.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/cottonwood/1827507396?i=1827507412&uo=4"
+  },
+  {
+   "id": 1422828464,
+   "name": "Cut My Lip",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/8d/0f/e88d0fae-542d-f38a-7fa9-a579de6f4088/mzaf_8518130522858439486.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/cut-my-lip/1422828208?i=1422828464&uo=4"
+  },
+  {
+   "id": 1827507601,
+   "name": "Days Lie Dormant",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/e5/bb/62e5bbc9-1f6c-2030-bb33-a5fd5eaa4fb0/mzaf_15413074744959969745.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/days-lie-dormant/1827507396?i=1827507601&uo=4"
+  },
+  {
+   "id": 974485810,
+   "name": "Doubt",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/18/8b/ac188b7d-ede2-6546-f127-4ba373950aaf/mzaf_4034588712522087740.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/doubt/974485462?i=974485810&uo=4"
+  },
+  {
+   "id": 1827507404,
+   "name": "Downstairs",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/38/2c/a0382c20-36d1-4e88-3690-3effa9797e3d/mzaf_1645620056497499974.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/downstairs/1827507396?i=1827507404&uo=4"
+  },
+  {
+   "id": 1876977596,
+   "name": "Drag Path",
+   "album": "Drag Path",
+   "date": "2025-09-12T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/d0/6d/b7d06d2d-2083-f417-b18d-f8ac862547b0/075679588968.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/e1/8d/5ce18dc7-92e0-c437-1c4c-3eb133a7dad3/mzaf_16869785547693954708.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/drag-path/1876977594?i=1876977596&uo=4"
+  },
+  {
+   "id": 1827507400,
+   "name": "Drum Show",
+   "album": "Breach",
+   "date": "2025-08-07T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/26/b3/8826b3d4-98f9-1a0b-d1ce-de3870ff5b64/mzaf_7857594907138737899.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/drum-show/1827507396?i=1827507400&uo=4"
+  },
+  {
+   "id": 974485806,
+   "name": "Fairly Local",
+   "album": "Blurryface",
+   "date": "2015-03-17T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/4f/59/404f5929-3f39-1738-8adf-363b43171239/mzaf_4560844548625566707.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/fairly-local/974485462?i=974485806&uo=4"
+  },
+  {
+   "id": 585128675,
+   "name": "Fake You Out",
+   "album": "Vessel",
+   "date": "2012-12-26T08:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/20/a6/0420a626-4084-5ec0-bfe4-40e57858f66b/mzaf_1374049292015004956.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/fake-you-out/585128397?i=585128675&uo=4"
+  },
+  {
+   "id": 1784341972,
+   "name": "Fall Away",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/23/56/ea2356a4-08f2-6971-2ca0-949348687676/mzaf_13748033373952637249.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/fall-away/1784341970?i=1784341972&uo=4"
+  },
+  {
+   "id": 1561837016,
+   "name": "Formidable",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/4d/a1/a34da173-d48d-cabb-30d5-5749e2082d21/mzaf_2482610071942594889.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/formidable/1561836997?i=1561837016&uo=4"
+  },
+  {
+   "id": 1784341976,
+   "name": "Friend, Please",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/6c/ed/be6cedb9-db54-6d8e-3d7f-376a80b10846/mzaf_5309757697843967905.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/friend-please/1784341970?i=1784341976&uo=4"
+  },
+  {
+   "id": 1827507401,
+   "name": "Garbage",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/be/0b/b1be0ba9-17ef-befe-4ead-e5a48627509c/mzaf_11342751172595103843.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/garbage/1827507396?i=1827507401&uo=4"
+  },
+  {
+   "id": 974485816,
+   "name": "Goner",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/0e/76/ba0e76f0-763c-27dd-42f6-41fd3d6e2ab2/mzaf_6673640928594657456.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/goner/974485462?i=974485816&uo=4"
+  },
+  {
+   "id": 1561837001,
+   "name": "Good Day",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/0c/af/b80cafdb-307f-a506-6a94-d4baee617b2d/mzaf_16705383968423521421.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/good-day/1561836997?i=1561837001&uo=4"
+  },
+  {
+   "id": 585128676,
+   "name": "Guns For Hands",
+   "album": "Vessel",
+   "date": "2011-07-08T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/66/23/ac6623ba-1102-b296-f960-9e67ef1d351c/mzaf_15983582473130925449.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/guns-for-hands/585128397?i=585128676&uo=4"
+  },
+  {
+   "id": 1155841862,
+   "name": "Heathens",
+   "album": "Suicide Squad: The Album (Collector's Edition)",
+   "date": "2016-06-16T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/94/cd/e8/94cde81d-f583-ccb4-bcc8-108c29cef74c/075679905741.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/a8/d4/51a8d4ad-47de-f794-82a1-10a6154263ac/mzaf_13851590939786011025.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/heathens/1155840229?i=1155841862&uo=4"
+  },
+  {
+   "id": 974485473,
+   "name": "Heavydirtysoul",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/29/2a/54292a4f-a2e4-a1fe-a5a2-4ff1b7b4e1ca/mzaf_3786874339030210375.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/heavydirtysoul/974485462?i=974485473&uo=4"
+  },
+  {
+   "id": 585128668,
+   "name": "Holding On To You",
+   "album": "Vessel",
+   "date": "2012-09-11T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/9d/51/099d5159-bba2-f1c8-8476-2b8d2e6b6eed/mzaf_11858233020590662931.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/holding-on-to-you/585128397?i=585128668&uo=4"
+  },
+  {
+   "id": 974485814,
+   "name": "Hometown",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/eb/e6/e0ebe6cb-6661-bd8d-569c-fbdf1764bb31/mzaf_6810368382397180620.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/hometown/974485462?i=974485814&uo=4"
+  },
+  {
+   "id": 585128670,
+   "name": "House of Gold",
+   "album": "Vessel",
+   "date": "2012-12-26T08:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/3a/3e/e43a3ea8-c80d-e316-c69c-f40131a84b82/mzaf_14618335615857652650.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/house-of-gold/585128397?i=585128670&uo=4"
+  },
+  {
+   "id": 1784341971,
+   "name": "Implicit Demand For Proof",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/3e/5b/213e5b5f-8d4c-f6e1-9a44-da5302956ada/mzaf_9894211507934052771.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/implicit-demand-for-proof/1784341970?i=1784341971&uo=4"
+  },
+  {
+   "id": 1827507604,
+   "name": "Intentions",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/a6/a7/c2a6a798-b79c-8bfb-0804-c82b47d08ebc/mzaf_7852269652428256851.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/intentions/1827507396?i=1827507604&uo=4"
+  },
+  {
+   "id": 1784341985,
+   "name": "Isle Of Flightless Birds",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/c2/78/31c278e2-85b4-c568-48b0-3adbdbc23c39/mzaf_376865047814724217.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/isle-of-flightless-birds/1784341970?i=1784341985&uo=4"
+  },
+  {
+   "id": 1784341978,
+   "name": "Johnny Boy",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/1c/54/bb1c5494-19d4-65d4-c0bf-bc21aa183a94/mzaf_15551118685231849651.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/johnny-boy/1784341970?i=1784341978&uo=4"
+  },
+  {
+   "id": 1422828209,
+   "name": "Jumpsuit",
+   "album": "Trench",
+   "date": "2018-07-11T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/90/b1/b390b182-ff3c-0eff-3907-cf36dcedf690/mzaf_3252300811541997375.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/jumpsuit/1422828208?i=1422828209&uo=4"
+  },
+  {
+   "id": 974485808,
+   "name": "Lane Boy",
+   "album": "Blurryface",
+   "date": "2015-05-04T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/a8/d8/d4a8d832-3100-2dab-0f15-a7c5f870a273/mzaf_8178638640353606672.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/lane-boy/974485462?i=974485808&uo=4"
+  },
+  {
+   "id": 1733371051,
+   "name": "Lavish",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/a1/df/dea1df21-341b-f174-53e9-77aed8aa67f0/mzaf_11135469056971554548.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/lavish/1733370881?i=1733371051&uo=4"
+  },
+  {
+   "id": 1422828468,
+   "name": "Leave the City",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/cd/6b/45cd6b8e-1438-f34e-94b4-8ab2fa115ff5/mzaf_13021705867692908097.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/leave-the-city/1422828208?i=1422828468&uo=4"
+  },
+  {
+   "id": 1422828467,
+   "name": "Legend",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/c0/cf/e4c0cf20-5cfc-4d75-6054-a58880e2d008/mzaf_18236037282957950273.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/legend/1422828208?i=1422828467&uo=4"
+  },
+  {
+   "id": 1507187886,
+   "name": "Level of Concern",
+   "album": "Level of Concern",
+   "date": "2020-04-09T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cd/b2/ac/cdb2ac23-6806-3840-aa2f-c637ee0cba44/075679817556.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/84/82/fa848285-d126-9135-0212-e37e5861b0dd/mzaf_8907703081609999420.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/level-of-concern/1507187367?i=1507187886&uo=4"
+  },
+  {
+   "id": 1422828211,
+   "name": "Levitate",
+   "album": "Trench",
+   "date": "2018-08-08T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/fd/94/0bfd946d-be48-2baa-14b5-9c0cb250d1ec/mzaf_12675702886623755087.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/levitate/1422828208?i=1422828211&uo=4"
+  },
+  {
+   "id": 1784341977,
+   "name": "March To the Sea",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/75/63/bf756300-a6f8-4c7e-c5da-52bbe5136ba9/mzaf_14817182115416924936.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/march-to-the-sea/1784341970?i=1784341977&uo=4"
+  },
+  {
+   "id": 974485813,
+   "name": "Message Man",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/d9/1c/eed91ca8-d2ec-b965-0350-8ca3c1d23c28/mzaf_3704970300734789611.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/message-man/974485462?i=974485813&uo=4"
+  },
+  {
+   "id": 1733371039,
+   "name": "Midwest Indigo",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/8e/e8/b98ee8f3-d921-8da0-ebf9-d00c9683d701/mzaf_2094621644136282003.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/midwest-indigo/1733370881?i=1733371039&uo=4"
+  },
+  {
+   "id": 585128669,
+   "name": "Migraine",
+   "album": "Vessel",
+   "date": "2012-07-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/65/43/1f654382-b491-ca74-ae44-ea90757eba5d/mzaf_6826984951588157949.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/migraine/585128397?i=585128669&uo=4"
+  },
+  {
+   "id": 1422828212,
+   "name": "Morph",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/6f/39/dc6f39f9-4777-883f-9e1d-722f10747418/mzaf_18193019777929552488.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/morph/1422828208?i=1422828212&uo=4"
+  },
+  {
+   "id": 1561837012,
+   "name": "Mulberry Street",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/b1/b6/3cb1b6e5-e738-43c6-70e2-745619cd6ded/mzaf_3216529770368787388.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/mulberry-street/1561836997?i=1561837012&uo=4"
+  },
+  {
+   "id": 1422828213,
+   "name": "My Blood",
+   "album": "Trench",
+   "date": "2018-08-27T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/7f/ad/4e7fad31-c2e5-8744-ee20-6e2cbd05746b/mzaf_11197098631272659611.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/my-blood/1422828208?i=1422828213&uo=4"
+  },
+  {
+   "id": 1733371057,
+   "name": "Navigating",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/0c/ed/9f0cede1-55fe-c36f-aa5b-712a73b78acd/mzaf_12864549612029395064.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/navigating/1733370881?i=1733371057&uo=4"
+  },
+  {
+   "id": 1422828216,
+   "name": "Neon Gravestones",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/f4/db/b0f4dbcb-e781-fde2-40dd-fcb5e6698610/mzaf_2211824902907362443.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/neon-gravestones/1422828208?i=1422828216&uo=4"
+  },
+  {
+   "id": 1561837011,
+   "name": "Never Take It",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/f7/21/daf721ac-4580-3968-5207-6d2c78a42fc9/mzaf_9287061945563707336.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/never-take-it/1561836997?i=1561837011&uo=4"
+  },
+  {
+   "id": 1733370884,
+   "name": "Next Semester",
+   "album": "Clancy",
+   "date": "2024-03-27T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/f1/92/9ff19216-63ef-7e2e-ac3d-e0e117a6f1ba/mzaf_8173775916024169199.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/next-semester/1733370881?i=1733370884&uo=4"
+  },
+  {
+   "id": 1422828219,
+   "name": "Nico And The Niners",
+   "album": "Trench",
+   "date": "2018-07-11T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/ad/1f/96ad1fc4-0600-ad72-a0c0-964c11a15a46/mzaf_14603824564368073055.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/nico-and-the-niners/1422828208?i=1422828219&uo=4"
+  },
+  {
+   "id": 1561837019,
+   "name": "No Chances",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/a1/7c/94a17cde-6195-7c8c-13cf-017856b97f75/mzaf_1542509088377757996.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/no-chances/1561836997?i=1561837019&uo=4"
+  },
+  {
+   "id": 974485815,
+   "name": "Not Today",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/a7/5f/59a75f0b-3865-bdde-9b2f-bf0c4530f615/mzaf_15869915079311780206.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/not-today/974485462?i=974485815&uo=4"
+  },
+  {
+   "id": 585128667,
+   "name": "Ode To Sleep",
+   "album": "Vessel",
+   "date": "2011-07-08T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/da/f0/39daf0bc-72e8-542e-1945-7d4efa6c68ed/mzaf_15607026572563298887.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/ode-to-sleep/585128397?i=585128667&uo=4"
+  },
+  {
+   "id": 1784341979,
+   "name": "Oh Ms Believer",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/88/7a/d4887aed-2ce9-1aae-f736-78b63214cebe/mzaf_8881436927181656699.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/oh-ms-believer/1784341970?i=1784341979&uo=4"
+  },
+  {
+   "id": 1733371065,
+   "name": "Oldies Station",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/b3/7b/9bb37b2c-4a5f-e49f-7c90-f810c347c472/mzaf_15704381656236378542.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/oldies-station/1733370881?i=1733371065&uo=4"
+  },
+  {
+   "id": 1827507415,
+   "name": "One Way",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/98/b4/dc98b437-f352-5bed-202d-de249041c657/mzaf_5609764297806832870.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/one-way/1827507396?i=1827507415&uo=4"
+  },
+  {
+   "id": 1733370882,
+   "name": "Overcompensate",
+   "album": "Clancy",
+   "date": "2024-03-02T08:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/71/0c/ff710c94-a055-59b5-6181-d7cf05248fb6/mzaf_4879672754594416882.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/overcompensate/1733370881?i=1733370882&uo=4"
+  },
+  {
+   "id": 1733371252,
+   "name": "Paladin Strait",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/b6/86/e0b68644-fd4d-8381-18c4-dee93d5d0abc/mzaf_10533368190800067484.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/paladin-strait/1733370881?i=1733371252&uo=4"
+  },
+  {
+   "id": 1422828466,
+   "name": "Pet Cheetah",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/58/c1/5d58c1bf-296b-3a66-079a-0c946a680576/mzaf_5875297972402863415.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/pet-cheetah/1422828208?i=1422828466&uo=4"
+  },
+  {
+   "id": 974485811,
+   "name": "Polarize",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/ed/8b/f9ed8bbe-27be-070f-4549-05e81e20a2a3/mzaf_17208250614014642765.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/polarize/974485462?i=974485811&uo=4"
+  },
+  {
+   "id": 1827507398,
+   "name": "RAWFEAR",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/f2/2c/9ff22c05-37e9-e682-80f9-7a1cfdf2c229/mzaf_18227273331185292719.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/rawfear/1827507396?i=1827507398&uo=4"
+  },
+  {
+   "id": 1561837020,
+   "name": "Redecorate",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/86/f3/3b86f312-8099-550e-e53d-ba0f92855f1a/mzaf_6274381316264518839.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/redecorate/1561836997?i=1561837020&uo=4"
+  },
+  {
+   "id": 974485805,
+   "name": "Ride",
+   "album": "Blurryface",
+   "date": "2015-05-12T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/ae/5a/a5ae5a7b-7c4e-7100-9deb-a76b1c135938/mzaf_17639656187741755654.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/ride/974485462?i=974485805&uo=4"
+  },
+  {
+   "id": 1827507408,
+   "name": "Robot Voices",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/95/8f/0d958fc7-e588-d9c5-c52e-a36809e9a9b9/mzaf_5441884679802753283.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/robot-voices/1827507396?i=1827507408&uo=4"
+  },
+  {
+   "id": 1733371042,
+   "name": "Routines In The Night",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/98/ab/4498ab0f-0837-5d07-4062-38fcef78d2be/mzaf_2510383945900102202.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/routines-in-the-night/1733370881?i=1733371042&uo=4"
+  },
+  {
+   "id": 1561837010,
+   "name": "Saturday",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/c4/79/a5c479f4-9180-1e1f-2456-be39cad84849/mzaf_15185644237862450609.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/saturday/1561836997?i=1561837010&uo=4"
+  },
+  {
+   "id": 585128673,
+   "name": "Screen",
+   "album": "Vessel",
+   "date": "2012-12-26T08:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/82/09/1a82095b-e846-a875-25df-e5c7cf76f137/mzaf_8110091963360856451.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/screen/585128397?i=585128673&uo=4"
+  },
+  {
+   "id": 585128672,
+   "name": "Semi-Automatic",
+   "album": "Vessel",
+   "date": "2012-12-26T08:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/76/c7/ff76c776-ad67-add3-c874-dabd3539b6c0/mzaf_2669260557717757578.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/semi-automatic/585128397?i=585128672&uo=4"
+  },
+  {
+   "id": 1561837008,
+   "name": "Shy Away",
+   "album": "Scaled And Icy",
+   "date": "2021-04-07T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/e6/cf/69e6cf46-73fd-62f1-2625-057be5c07768/mzaf_15057556754004683449.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/shy-away/1561836997?i=1561837008&uo=4"
+  },
+  {
+   "id": 1422828215,
+   "name": "Smithereens",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/5f/1b/cf5f1b54-0332-6233-cce0-7e78014d0e50/mzaf_9168680784675951220.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/smithereens/1422828208?i=1422828215&uo=4"
+  },
+  {
+   "id": 1733371064,
+   "name": "Snap Back",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/20/59/41205950-ee43-b4bf-b729-7a78bd621261/mzaf_16560144984225735022.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/snap-back/1733370881?i=1733371064&uo=4"
+  },
+  {
+   "id": 974485474,
+   "name": "Stressed Out",
+   "album": "Blurryface",
+   "date": "2015-04-28T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/74/e8/a974e8f2-0693-9371-bb6c-87047a486254/mzaf_1898989387861959316.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/stressed-out/974485462?i=974485474&uo=4"
+  },
+  {
+   "id": 1827507603,
+   "name": "Tally",
+   "album": "Breach",
+   "date": "2025-09-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/08/3b/ae083b03-b302-8ffc-8e0c-cfd1490a9c78/mzaf_7597810777076267455.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/tally/1827507396?i=1827507603&uo=4"
+  },
+  {
+   "id": 1784341983,
+   "name": "Taxi Cab",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/ff/6a/e9ff6ad2-0799-314a-514e-c74d09429963/mzaf_11342754079241193204.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/taxi-cab/1784341970?i=1784341983&uo=4"
+  },
+  {
+   "id": 974485807,
+   "name": "Tear in My Heart",
+   "album": "Blurryface",
+   "date": "2015-04-06T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/e6/b2/90e6b254-100e-8baa-7c47-adbc9d56a2d9/mzaf_11897498429240967213.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/tear-in-my-heart/974485462?i=974485807&uo=4"
+  },
+  {
+   "id": 1827507402,
+   "name": "The Contract",
+   "album": "Breach",
+   "date": "2025-06-12T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/fc/4b/8efc4b5f-21f4-769e-dc84-760d931be731/mzaf_15905598527037377116.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/the-contract/1827507396?i=1827507402&uo=4"
+  },
+  {
+   "id": 1422828217,
+   "name": "The Hype",
+   "album": "Trench",
+   "date": "2018-10-05T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/60/8d/00608de6-da1c-2bda-82c8-76062bb3d0c9/mzaf_9458155450437216511.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/the-hype/1422828208?i=1422828217&uo=4"
+  },
+  {
+   "id": 974485809,
+   "name": "The Judge",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/43/6b/13436b87-5449-2755-1087-9baed7c26b32/mzaf_17237114261944679373.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/the-judge/974485462?i=974485809&uo=4"
+  },
+  {
+   "id": 1561837009,
+   "name": "The Outside",
+   "album": "Scaled And Icy",
+   "date": "2021-05-21T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/f2/15/24f215e3-52cc-078b-d799-d58d606feddd/075679786210.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/3d/50/1e3d5031-b56b-e255-0b9c-c08139be291f/mzaf_6306749190787390470.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/the-outside/1561836997?i=1561837009&uo=4"
+  },
+  {
+   "id": 1784341973,
+   "name": "The Pantaloon",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/6d/b2/496db295-365d-d48b-f431-ce2cc9c64c80/mzaf_13273663292133566295.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/the-pantaloon/1784341970?i=1784341973&uo=4"
+  },
+  {
+   "id": 585128674,
+   "name": "The Run and Go",
+   "album": "Vessel",
+   "date": "2012-12-26T08:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/37/ec/8d37ecc9-0bbd-f0bf-c607-e526528d393e/mzaf_6603938748879144010.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/the-run-and-go/585128397?i=585128674&uo=4"
+  },
+  {
+   "id": 1784341981,
+   "name": "Trapdoor",
+   "album": "Twenty One Pilots",
+   "date": "2009-12-29T12:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/7a/d0/ca7ad083-e97a-de0c-a8f2-5e144662dc87/884501253109_cover.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/35/5a/df355a41-509b-8a4f-a0f0-8b7d3fbd1b86/mzaf_4747584699950851062.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/trapdoor/1784341970?i=1784341981&uo=4"
+  },
+  {
+   "id": 585128677,
+   "name": "Trees",
+   "album": "Vessel",
+   "date": "2011-07-08T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/2b/35/c62b3575-2e6f-dc69-46c3-a82bb5046ccc/mzaf_11624062603744629525.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/trees/585128397?i=585128677&uo=4"
+  },
+  {
+   "id": 585128678,
+   "name": "Truce",
+   "album": "Vessel",
+   "date": "2012-12-26T08:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b3/66/08b366ab-26d6-caf0-8883-c5683b18551b/mzaf_11794938901239985656.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/truce/585128397?i=585128678&uo=4"
+  },
+  {
+   "id": 1733371044,
+   "name": "Vignette",
+   "album": "Clancy",
+   "date": "2024-05-24T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/ce/4a/72ce4acc-ca06-732a-c0b5-8025bc94e0a6/mzaf_2438594040582772869.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/vignette/1733370881?i=1733371044&uo=4"
+  },
+  {
+   "id": 974485812,
+   "name": "We Don't Believe What's on TV",
+   "album": "Blurryface",
+   "date": "2015-05-17T07:00:00Z",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/300x300bb.jpg",
+   "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/c7/36/bac736e1-b2a2-f000-a321-57fc6ca8b25d/mzaf_8819012321375253364.plus.aac.p.m4a",
+   "link": "https://music.apple.com/se/album/we-dont-believe-whats-on-tv/974485462?i=974485812&uo=4"
+  }
+ ]
+}
